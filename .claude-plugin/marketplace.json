@@ -1,0 +1,15 @@
+{
+  "name": "tap-marketplace",
+  "owner": {
+    "name": "TAP",
+    "url": "https://tapsds.com"
+  },
+  "plugins": [
+    {
+      "name": "tap",
+      "source": "./",
+      "description": "TAP — Transform Any Prompt: write, improve and review prompts for any AI tool, with coaching in English, Filipino or Taglish.",
+      "version": "1.0.0"
+    }
+  ]
+}
