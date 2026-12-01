@@ -1,0 +1,13 @@
+{
+  "name": "tap",
+  "displayName": "TAP — Transform Any Prompt",
+  "version": "1.0.0",
+  "description": "TAP (Transform Any Prompt) turns rough requests into strong, copy-ready prompts for any AI tool — Claude, ChatGPT, Gemini, Midjourney, Veo, Sora, Cursor and more — and teaches why they work. English, Filipino and Taglish.",
+  "author": {
+    "name": "TAP",
+    "url": "https://tapsds.com"
+  },
+  "homepage": "https://tapsds.com",
+  "license": "MIT",
+  "keywords": ["prompt", "prompt-engineering", "midjourney", "chatgpt", "veo", "sora", "filipino", "taglish", "coach"]
+}
