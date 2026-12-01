@@ -43,9 +43,10 @@ Works for everyone — developers, designers, marketers, admin staff, students �
 ```
 
 ### Claude app (claude.ai, desktop, mobile)
-1. On GitHub click **Code → Download ZIP**, unzip it, then right-click the `skills/transform-any-prompt` folder and compress it to a ZIP.
-2. Go to **Settings → Capabilities → Skills → Upload skill** and pick the ZIP.
-3. Ask: *"Improve my Midjourney prompt: …"*
+1. Download from the [latest release](https://github.com/tapitsds-rgb/transform-any-prompt/releases/latest):
+   - **[tap-plugin.zip](https://github.com/tapitsds-rgb/transform-any-prompt/releases/download/v1.0.0/tap-plugin.zip)** — full plugin. Upload under **Plugins → Upload a plugin**.
+   - **[transform-any-prompt-skill.zip](https://github.com/tapitsds-rgb/transform-any-prompt/releases/download/v1.0.0/transform-any-prompt-skill.zip)** — skill only. Upload under **Settings → Capabilities → Skills → Upload skill**.
+2. Ask: *"Improve my Midjourney prompt: …"*
 
 ## How to use
 
