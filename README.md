@@ -38,12 +38,12 @@ Works for everyone — developers, designers, marketers, admin staff, students �
 
 ### Claude Code
 ```
-/plugin marketplace add <github-owner>/transform-any-prompt
+/plugin marketplace add tapitsds-rgb/transform-any-prompt
 /plugin install tap@tap-marketplace
 ```
 
 ### Claude app (claude.ai, desktop, mobile)
-1. Download `skills/transform-any-prompt` as a ZIP (or grab `transform-any-prompt-skill.zip` from Releases).
+1. On GitHub click **Code → Download ZIP**, unzip it, then right-click the `skills/transform-any-prompt` folder and compress it to a ZIP.
 2. Go to **Settings → Capabilities → Skills → Upload skill** and pick the ZIP.
 3. Ask: *"Improve my Midjourney prompt: …"*
 
